@@ -5,6 +5,11 @@ export default function Products() {
   return (
     
     <div>
+        <nav>
+            <Link to ='./Products/1'>Iphone</Link>
+            <Link to ='./Products/2'>SamSung</Link>
+            <Link to ='./Products/3'>Laptop</Link>
+        </nav>
         <h1>
             Product ID: {productID}
         </h1>
